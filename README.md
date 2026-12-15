@@ -140,6 +140,7 @@ npm install
 npm run dev        # http://localhost:5330
 npm run build
 npm run lint       # oxlint
+npm test           # node test/site-plan.test.mjs
 ```
 
 ## Legal
