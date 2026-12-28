@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",
-    "framer-motion": "^13.4.4",
+    "framer-motion": "^15.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "reicon-react": "^1.2.7",
